@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solar System | COSMIC ODYSSEY</title>
+<link rel="stylesheet" href="css/style.css"></head><body class="p-solar-system">
+<canvas id="stars"></canvas><nav><a href="index.html">Home</a><a href="planets.html">Planets</a><a href="solar-system.html" aria-current="page">Solar System</a><a href="missions.html">Missions</a><a href="discoveries.html">Space Discoveries</a><a href="games.html">Games and Quiz</a></nav>
+<header class="title"><h1>Solar System</h1><p>Eight planets orbiting one star. Sizes and distances are not to scale.</p></header>
+<div class="ticker"><button>Pause text</button><div><p><span>Eight planets, one star</span><span>Planets closer to the Sun move faster</span><span>The Kuiper Belt lies beyond Neptune</span><span aria-hidden="true"></span><span aria-hidden=true>Eight planets, one star</span><span aria-hidden=true>Planets closer to the Sun move faster</span><span aria-hidden=true>The Kuiper Belt lies beyond Neptune</span></p></div></div>
+<main><section><div class="bar"><button data-zoom="20">Zoom in</button><button data-zoom="-20">Zoom out</button><button data-zoom="0">Fit</button></div><div id="zoomer"><div id="system"></div></div><div class="bar"><button id="pause">Pause orbits</button><button id="reset">Reset</button><label>Speed <input id="speed" type="range" min="0.2" max="4" step="0.2" value="1"></label></div><div class="bar" id="picker"></div><p>Sizes and distances are not to scale.</p><h2>How it fits together</h2><p>The planets orbit the Sun in nearly the same plane and the same direction. The asteroid belt lies between Mars and Jupiter; the Kuiper Belt lies beyond Neptune.</p></section><article id="info" aria-live="polite"></article></main>
+<div class="pager"><a href="planets.html">← Previous: Planet Explorer</a><span>Page 3 of 6</span><a href="missions.html">Next: Space Missions →</a></div>
+<footer>College project. Photos: NASA missions via Wikimedia Commons.</footer>
+<script src="js/data.js"></script><script src="js/script.js"></script><script src="js/ui.js"></script><script src="js/explore.js"></script></body></html>
